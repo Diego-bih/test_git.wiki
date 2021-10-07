@@ -1,7 +1,8 @@
 Curs de Sololearn:
 - Main Page
-![No](https://photos.app.goo.gl/z1by9YP1MSE9jgAC7)
+https://drive.google.com/file/d/1bH9j3hWChVBibVwHfjMO3jusBMZ0jpqM/view?usp=sharing
 - Main Java
+https://drive.google.com/file/d/1xxlrbDCcDsBkbTEzOaJFfKtXXHLP5b_r/view?usp=sharing
 - Challenge history
 - Challenge win 1
 - - Result
