@@ -1,6 +1,5 @@
 Curs de Sololearn:
-- Main Page
-![hi](https://ibb.co/kcxPvyd)
+- Main Page![](C:\Users\Diego Ramirez\Pictures)
 - Main Java
 https://drive.google.com/file/d/1xxlrbDCcDsBkbTEzOaJFfKtXXHLP5b_r/view?usp=sharing
 - Challenge history
