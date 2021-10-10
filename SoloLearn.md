@@ -6,6 +6,7 @@ Curs de Sololearn:
 - Challenge history
 ![IMG_3784](https://user-images.githubusercontent.com/77398946/136692473-45f079ea-8516-475d-840e-0137e548b684.PNG)
 - Challenge win 1
+- Result
 ![IMG_3850](https://user-images.githubusercontent.com/77398946/136692545-36aa2a6a-6f12-4607-8063-e36d745f9602.jpg)
 - 5 Questions
 ![IMG_3840](https://user-images.githubusercontent.com/77398946/136692564-51da8a32-1d36-41b1-984e-9c45bf813083.PNG)
@@ -14,6 +15,7 @@ Curs de Sololearn:
 ![IMG_3843](https://user-images.githubusercontent.com/77398946/136692556-be9b29ae-23a4-485f-b92d-3f8ae454489c.PNG)
 ![IMG_3844](https://user-images.githubusercontent.com/77398946/136692557-71389ab3-35f1-4e79-b4a3-9d8d97846154.PNG)
 - Challenge win 2
+- Result
 ![IMG_3851](https://user-images.githubusercontent.com/77398946/136692543-f0fb2820-4a0e-468c-9db2-6cbb761f98af.jpg)
 - 5 Questions
 ![IMG_3845](https://user-images.githubusercontent.com/77398946/136692558-e28b6843-f4e4-44c1-a9e7-78302f22f2d4.PNG)
