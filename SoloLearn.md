@@ -1,5 +1,6 @@
 Curs de Sololearn:
 - Main Page
+file:///C:/Users/Diego%20Ramirez/Pictures/SoloLearnMain.PNG
 - Main Java
 https://drive.google.com/file/d/1xxlrbDCcDsBkbTEzOaJFfKtXXHLP5b_r/view?usp=sharing
 - Challenge history
