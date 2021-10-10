@@ -5,8 +5,7 @@ Curs de Sololearn:
 ![Java](https://user-images.githubusercontent.com/77398946/136692352-00c05a8d-8e7c-4cd0-87fc-b4cfd8a5f52c.PNG)
 - Challenge history
 ![IMG_3784](https://user-images.githubusercontent.com/77398946/136692473-45f079ea-8516-475d-840e-0137e548b684.PNG)
-- Challenge win 1
-- ![IMG_3850](https://user-images.githubusercontent.com/77398946/136692545-36aa2a6a-6f12-4607-8063-e36d745f9602.jpg)
+- Challenge win 1 ![IMG_3850](https://user-images.githubusercontent.com/77398946/136692545-36aa2a6a-6f12-4607-8063-e36d745f9602.jpg)
 - 5 Questions
 ![IMG_3840](https://user-images.githubusercontent.com/77398946/136692564-51da8a32-1d36-41b1-984e-9c45bf813083.PNG)
 ![IMG_3841](https://user-images.githubusercontent.com/77398946/136692554-b40c0706-3a95-46a8-9aec-c3c09ea4e62d.PNG)
